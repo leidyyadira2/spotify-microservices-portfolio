@@ -4,13 +4,13 @@ Proyecto académico desarrollado en equipo para implementar una arquitectura bas
 
 ---
 
-## 📖 Descripción
+##  Descripción
 
 Este proyecto implementa una arquitectura de microservicios inspirada en una plataforma de música como Spotify. Cada servicio es independiente y está desacoplado, lo que facilita el mantenimiento, la escalabilidad y el despliegue mediante contenedores Docker.
 
 ---
 
-## 👩‍💻 Mi participación
+##  Mi participación
 
 Durante el desarrollo del proyecto participé en las siguientes actividades:
 
@@ -23,7 +23,7 @@ Durante el desarrollo del proyecto participé en las siguientes actividades:
 
 ---
 
-## 🛠 Tecnologías utilizadas
+##  Tecnologías utilizadas
 
 - Python
 - Flask
@@ -35,7 +35,7 @@ Durante el desarrollo del proyecto participé en las siguientes actividades:
 
 ---
 
-## 🎯 Objetivos del proyecto
+##  Objetivos del proyecto
 
 - Implementar una arquitectura basada en microservicios.
 - Desplegar servicios mediante contenedores Docker.
@@ -45,12 +45,12 @@ Durante el desarrollo del proyecto participé en las siguientes actividades:
 
 ---
 
-## 📌 Estado del proyecto
+##  Estado del proyecto
 
 ✅ Proyecto académico finalizado.
 
 ---
 
-## 🤝 Colaboración
+##  Colaboración
 
 Este proyecto fue desarrollado como parte de un trabajo académico en equipo. La sección **"Mi participación"** describe específicamente las actividades en las que contribuí durante su desarrollo.
