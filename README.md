@@ -1,6 +1,4 @@
-# Portafolio - Microservicios de Spotify
-Proyecto académico de microservicios desarrollado en equipo con Docker, Flask, MySQL y Kafka.
-
+# Microservicios inspirada en Spotify
 Proyecto académico desarrollado en equipo para implementar una arquitectura basada en microservicios utilizando Docker, Flask, MySQL y Apache Kafka.
 
 Descripción:
