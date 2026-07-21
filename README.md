@@ -1,158 +1,67 @@
-# Spotify Microservices Architecture
+# Microservicios inspirados en Spotify
 
-Proyecto académico basado en una arquitectura de microservicios inspirada en plataformas de streaming musical como Spotify.
-
----
-
-# Objetivo
-
-Implementar una arquitectura distribuida utilizando microservicios desarrollados en Python y Flask, integrando tecnologías modernas como Docker, Docker Compose, GitHub, Kafka y Ubuntu Server.
-
-El proyecto busca aplicar conceptos de:
-
-- Arquitectura de Microservicios
-- Contenedores Docker
-- Comunicación entre servicios
-- Seguridad básica en APIs
-- Monitoreo y escalabilidad
-- Virtualización en Linux
+Proyecto académico desarrollado en equipo para implementar una arquitectura basada en microservicios, utilizando Docker, Flask, MySQL y Apache Kafka. El objetivo fue diseñar una aplicación escalable donde cada servicio cumple una función específica y se comunica mediante APIs REST.
 
 ---
 
-#  Arquitectura del Proyecto
+##  Descripción
 
-El sistema está dividido en varios microservicios independientes:
-
-| Microservicio | Función |
-|---|---|
-| Auth Service | Registro y autenticación de usuarios |
-| Music Service | Gestión de canciones |
-| Playlist Service | Administración de playlists |
-| Notification Service | Simulación de notificaciones |
+Este proyecto implementa una arquitectura de microservicios inspirada en una plataforma de música como Spotify. Cada servicio es independiente y está desacoplado, lo que facilita el mantenimiento, la escalabilidad y el despliegue mediante contenedores Docker.
 
 ---
 
-#  Tecnologías Utilizadas
+##  Mi participación
 
-- Python 3
+Durante el desarrollo del proyecto participé en las siguientes actividades:
+
+- Desarrollo del **Music Service**.
+- Implementación de la API REST utilizando **Flask**.
+- Integración del servicio con **MySQL**.
+- Configuración de **Docker** y **Docker Compose**.
+- Pruebas y validación de los endpoints de la API.
+- Participación en la integración de la arquitectura de microservicios.
+
+---
+
+##  Tecnologías utilizadas
+
+- Python
 - Flask
 - Docker
 - Docker Compose
-- Ubuntu Server
-- Git & GitHub
+- MySQL
 - Apache Kafka
-- Grafana
-- SQLite
+- REST API
 
 ---
 
-#  Contenedorización
+##  Objetivos del proyecto
 
-Cada microservicio se ejecuta dentro de un contenedor Docker independiente, permitiendo:
-
-- Aislamiento de servicios
-- Escalabilidad
-- Fácil despliegue
-- Portabilidad del sistema
-
----
-
-#  Seguridad Implementada
-
-## Vulnerabilidades identificadas
-
-Durante el desarrollo del proyecto se detectaron algunas vulnerabilidades en el `auth-service`.
-
-### Problemas encontrados
-
-- Contraseñas almacenadas en texto plano
-- Comunicación HTTP sin cifrado
-- Falta de validaciones de seguridad
-
-### Soluciones aplicadas
-
-- Implementación de hash de contraseñas con `werkzeug.security`
-- Uso de `generate_password_hash()`
-- Validación segura con `check_password_hash()`
-- Recomendación de implementación HTTPS con SSL/TLS
+- Implementar una arquitectura basada en microservicios.
+- Desplegar servicios mediante contenedores Docker.
+- Gestionar la comunicación entre servicios.
+- Aplicar buenas prácticas en el desarrollo de APIs REST.
+- Integrar una base de datos MySQL para el almacenamiento de información.
 
 ---
 
-#  Estructura del Proyecto
+##  Estado del proyecto
 
-```bash
-spotify-microservices-architecture/
-│
-├── auth-service/
-├── music-service/
-├── playlist-service/
-├── notification-service/
-├── docker/
-├── docs/
-├── evidencias/
-└── README.md
-```
+ Proyecto académico finalizado.
 
 ---
 
-#  Ejecución del Proyecto
+##  Colaboración
 
-## Clonar repositorio
-
-```bash
-git clone https://github.com/HenryFernando09/spotify-microservices-architecture.git
-```
-
-## Levantar contenedores
-
-```bash
-docker-compose up --build
-```
+Este proyecto fue desarrollado como parte de un trabajo académico en equipo. La sección **"Mi participación"** describe específicamente las actividades en las que contribuí durante su desarrollo.
 
 ---
+## Aprendizajes
 
-#  Estado del Proyecto
+Durante el desarrollo de este proyecto fortalecí conocimientos en:
 
- Proyecto en desarrollo académico.
-
-Actualmente se encuentra en implementación de:
-
-- Comunicación entre microservicios
-- Monitoreo con Grafana
-- Integración con Kafka
-
----
-
-#  Integrantes
-
-- Henry 
-- Leidy
-- Jersy
-- Mijael
-
----
-
-##  Monitoreo y Observabilidad
-
-El proyecto implementa monitoreo en tiempo real utilizando Prometheus y Grafana desplegados mediante Docker Compose sobre Ubuntu Server.
-
-### Componentes implementados
-
-* Prometheus
-* Grafana
-* Node Exporter
-* cAdvisor
-* Docker Network
-
-### Métricas monitoreadas
-
-* Uso de CPU
-* Uso de memoria RAM
-* Estado de microservicios
-* Contenedores activos
-* Tráfico de red
-
-### Objetivo de la implementación
-
-Para esta implementación se realizó el monitoreo completo del microservicio `auth-service` como ejemplo funcional de integración entre Docker, Prometheus y Grafana. Los demás microservicios pueden incorporar el mismo mecanismo de métricas siguiendo la misma arquitectura de monitoreo.
-
+• Arquitectura de microservicios.
+• Desarrollo de APIs REST.
+• Contenerización con Docker.
+• Integración con bases de datos MySQL.
+• Trabajo colaborativo mediante Git y GitHub.
