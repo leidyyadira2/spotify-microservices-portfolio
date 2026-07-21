@@ -1,4 +1,4 @@
-# Spotify Microservices Portfolio
+# Microservicios inspirados en Spotify
 
 Proyecto académico desarrollado en equipo para implementar una arquitectura basada en microservicios, utilizando Docker, Flask, MySQL y Apache Kafka. El objetivo fue diseñar una aplicación escalable donde cada servicio cumple una función específica y se comunica mediante APIs REST.
 
@@ -54,3 +54,14 @@ Durante el desarrollo del proyecto participé en las siguientes actividades:
 ##  Colaboración
 
 Este proyecto fue desarrollado como parte de un trabajo académico en equipo. La sección **"Mi participación"** describe específicamente las actividades en las que contribuí durante su desarrollo.
+
+---
+## Aprendizajes
+
+Durante el desarrollo de este proyecto fortalecí conocimientos en:
+
+• Arquitectura de microservicios.
+• Desarrollo de APIs REST.
+• Contenerización con Docker.
+• Integración con bases de datos MySQL.
+• Trabajo colaborativo mediante Git y GitHub.
